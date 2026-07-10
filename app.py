@@ -11,7 +11,8 @@ plt.style.use('dark_background')
 
 # Load models and data
 @st.cache_resource
-def load_data():
+def load_data() -> tuple:
+    """Load the dataset and the trained XGBoost models."""
     df = pd.read_csv('Future of Jobs AI Dataset.csv')
     risk_model = joblib.load('xgb_risk_model.pkl')
     salary_model = joblib.load('xgb_salary_model.pkl')
