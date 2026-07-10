@@ -39,4 +39,4 @@ def generate_career_advice(job_title, country, experience_level, education_level
         response = model.generate_content(prompt)
         return response.text
     except Exception as e:
-        return f"❌ **Error generating advice**: {str(e)}\nPlease check your API key and try again."
+        return f"❌ **Error generating advice**: {str(e)}\n\nPlease ensure your API key is valid and try again."
